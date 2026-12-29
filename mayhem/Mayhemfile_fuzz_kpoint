@@ -1,0 +1,9 @@
+project: savantenvs/spglib
+target: fuzz_kpoint
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_kpoint/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_kpoint
+    libfuzzer: true
+    timeout: 10

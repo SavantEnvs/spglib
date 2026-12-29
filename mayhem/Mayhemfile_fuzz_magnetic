@@ -1,0 +1,9 @@
+project: savantenvs/spglib
+target: fuzz_magnetic
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_magnetic/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_magnetic
+    libfuzzer: true
+    timeout: 10

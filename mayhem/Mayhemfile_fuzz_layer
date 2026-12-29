@@ -1,0 +1,9 @@
+project: savantenvs/spglib
+target: fuzz_layer
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_layer/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_layer
+    libfuzzer: true
+    timeout: 10

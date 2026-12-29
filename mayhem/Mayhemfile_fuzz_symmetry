@@ -1,0 +1,9 @@
+project: savantenvs/spglib
+target: fuzz_symmetry
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_symmetry/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_symmetry
+    libfuzzer: true
+    timeout: 10
